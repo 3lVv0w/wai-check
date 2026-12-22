@@ -11,7 +11,7 @@
     "og": "node scripts/og-data.mjs | swift scripts/og-images.swift public/og"
   },
   "dependencies": {
-    "@thai-check/core": "https://github.com/3lVv0w/check-core/archive/refs/tags/v1.0.0.tar.gz"
+    "@thai-check/core": "https://github.com/3lVv0w/check-core/archive/refs/tags/v1.0.1.tar.gz"
   },
   "devDependencies": {
     "vite": "^8.4.2"
