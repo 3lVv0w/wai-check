@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>เกี่ยวกับ WAI CHECK และช่องทางติดต่อ</title>
+  <meta name="description" content="WAI CHECK คือเว็บเช็กแผ่นดินไหวใกล้เคียง ความชื้นดิน 72 ชม. และความเสี่ยงดินถล่มเรียลไทม์ทั้ง 77 จังหวัด ข้อมูลมาจากไหน และติดต่อทีมงานได้ทางไหน" />
+  <link rel="canonical" href="https://waicheck.com/about" />
+  <meta name="theme-color" content="#0b0907" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="เกี่ยวกับ WAI CHECK และช่องทางติดต่อ" />
+  <meta property="og:description" content="WAI CHECK คือเว็บเช็กแผ่นดินไหวและเสถียรภาพดินเรียลไทม์ทั้ง 77 จังหวัด ในจักรวาล 4 ธาตุ" />
+  <meta property="og:url" content="https://waicheck.com/about" />
+  <meta property="og:image" content="https://waicheck.com/og/default.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://waicheck.com/og/default.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <script type="module" src="/src/page.js"></script>
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="page-top">
+      <a class="brand" href="/"><span class="brand-dot"></span><span class="brand-name">WAI CHECK</span></a>
+      <a class="page-back" href="/">← กลับไปเช็กแผ่นดินไหว</a>
+    </header>
+
+    <main class="doc">
+      <h1>เกี่ยวกับ WAI CHECK</h1>
+      <p class="lead">เมื่อรู้สึกเหมือนตึกโยกหรือฝนตกหนักติดกันหลายวัน คนไทยมักอยากรู้ทันทีว่า "เมื่อกี้แผ่นดินไหวหรือแค่เวียนหัว?" WAI CHECK จึงดึงข้อมูลแผ่นดินไหวจาก USGS ควบคู่กับความชื้นดินสะสมจาก Open-Meteo มาสรุปเป็น 5 ระดับที่เข้าใจง่ายในพริบตา พร้อมการ์ดเช็กความพร้อมและรายงานสถานการณ์เข้าสู่ Warroom</p>
+
+      <section class="panel">
+        <h2>ข้อมูลมาจากไหน</h2>
+        <p>เราดึงข้อมูลเหตุการณ์แผ่นดินไหวในรัศมี 800 กิโลเมตร (ขนาด M2.5 ขึ้นไป) จาก <a href="https://earthquake.usgs.gov/fdsnws/event/1/" target="_blank" rel="noopener">USGS Earthquake API</a> ควบคู่กับค่าความชื้นดินผิวบน (<code>soil_moisture_0_to_7cm</code>) และฝนสะสม 72 ชั่วโมงจาก <a href="https://open-meteo.com/en/docs" target="_blank" rel="noopener">Open-Meteo</a> ครบทั้ง 77 จังหวัด</p>
+      </section>
+
+      <section class="panel">
+        <h2>เกณฑ์ WAI SCALE และโหมดแจ้งเตือนจริงจังอัตโนมัติ</h2>
+        <p>WAI SCALE แบ่งระดับความสั่นสะเทือนและความเสี่ยงดินอุ้มน้ำออกเป็น 5 ขั้น โดยเมื่อสถานการณ์เข้าสู่ระดับ 4–5 (<strong>Auto-Serious Mode</strong>) เว็บจะสลับเข้าสู่โหมดความปลอดภัยและ <strong>ปิดแถบโฆษณาผู้สนับสนุนอัตโนมัติ</strong> เพื่อไม่ให้รบกวนข้อมูลรับมือเหตุฉุกเฉิน ดูขั้นตอนเอาตัวรอดที่ <a href="/earth-safety">คู่มือรับมือแผ่นดินไหวและดินถล่ม</a></p>
+      </section>
+
+      <section class="panel">
+        <h2>จักรวาล 4 ธาตุ (ดิน · น้ำ · ลม · ไฟ)</h2>
+        <p>WAI CHECK (ธาตุดิน) สร้างและดูแลโดย <a href="https://v0-krisada-vivek-portfolio.vercel.app/" target="_blank" rel="noopener"><strong>Krisada Vivek</strong></a> ร่วมกับ <a href="https://narokcheck.com/" target="_blank" rel="noopener">NAROK CHECK</a> (ไฟ/ความร้อน), FOON CHECK (ลม/ฝุ่น) และ PIAK CHECK (น้ำ/ฝน) มาสคอททั้ง 77 จังหวัดออกแบบขึ้นเองเพื่อการเรียนรู้และการเตรียมพร้อม ไม่ใช่มาสคอทอย่างเป็นทางการของจังหวัด</p>
+      </section>
+
+      <section class="panel">
+        <h2>เว็บนี้ฟรีได้อย่างไร</h2>
+        <p>เราหารายได้จากลิงก์พันธมิตรอุปกรณ์เตรียมพร้อมฉุกเฉิน (เช่น Shopee และ Lazada) และโฆษณา Google AdSense เฉพาะช่วงปกติ โดยปิดแถบสปอนเซอร์เมื่อเข้าสู่ระดับเฝ้าระวังสูง อ่านรายละเอียดที่ <a href="/disclosure">การเปิดเผยโฆษณาและลิงก์พันธมิตร</a></p>
+      </section>
+
+      <section class="panel" id="contact">
+        <h2>ติดต่อเรา</h2>
+        <p>แจ้งข้อมูลผิด ขอใช้สิทธิเรื่องข้อมูลส่วนบุคคล หรือสนใจเป็นสปอนเซอร์ ติดต่อเราผ่าน <a href="https://v0-krisada-vivek-portfolio.vercel.app/#contact" target="_blank" rel="noopener">หน้าติดต่อของผู้ดูแลเว็บ</a></p>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div data-element-switcher></div>
+    <nav aria-label="ลิงก์ท้ายเว็บ">
+      <a href="/">หน้าแรก</a>
+      <a href="/provinces">ทุกจังหวัด</a>
+      <a href="/earth-safety">คู่มือรับมือแผ่นดินไหว</a>
+      <a href="/guides">คู่มือเลือกซื้อ</a>
+      <a href="/about">เกี่ยวกับเรา</a>
+      <a href="/advertise">ลงโฆษณา</a>
+      <a href="/disclosure">การเปิดเผยโฆษณา</a>
+      <a href="/privacy">นโยบายความเป็นส่วนตัว</a>
+      <a href="/terms">ข้อกำหนดการใช้งาน</a>
+      <button type="button" data-consent-open>ตั้งค่าคุกกี้</button>
+    </nav>
+    <p class="footer-disclosure">บางลิงก์ในเว็บนี้เป็นลิงก์พันธมิตร (Affiliate) ถ้าคุณซื้อสินค้าผ่านลิงก์ เราอาจได้ค่าคอมมิชชันโดยคุณไม่ต้องจ่ายเพิ่ม</p>
+    <p>© 2026 WAI CHECK • ข้อมูลแผ่นดินไหวจาก <a href="https://earthquake.usgs.gov/" target="_blank" rel="noopener">USGS</a> และดินจาก <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a></p>
+  </footer>
+</body>
+</html>

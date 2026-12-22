@@ -1,0 +1,137 @@
+{
+  "config": {
+    "mode": "native",
+    "adsenseClient": "ca-pub-XXXXXXXXXXXXXXXX",
+    "adsenseSlotBanner": "1234567890",
+    "defaultUtmSource": "waicheck",
+    "updatedAt": "2026-12-13"
+  },
+  "earthBars": [
+    {
+      "id": "bar_prep_calm",
+      "minLevel": 0,
+      "maxLevel": 0,
+      "tag": "เตรียมพร้อมล่วงหน้าในวันที่ดินนิ่ง",
+      "title": "ชุดกระเป๋าฉุกเฉิน Go-Bag + นกหวีดและชุดปฐมพยาบาลประจำบ้าน",
+      "cta": "เช็กราคา",
+      "url": "https://s.shopee.co.th/YOUR_LINK_GOBAG",
+      "subId": "wai_bar_lv0"
+    },
+    {
+      "id": "bar_prep_soil",
+      "minLevel": 1,
+      "maxLevel": 2,
+      "tag": "เตรียมพร้อมฉุกเฉินในบ้านและคอนโด",
+      "title": "พาวเวอร์แบงก์ 20,000mAh + ไฟฉายโซลาร์/วิทยุฉุกเฉิน",
+      "cta": "ดูโปร",
+      "url": "https://s.shopee.co.th/YOUR_LINK_EMERGENCY_POWER",
+      "subId": "wai_bar_lv1_2"
+    }
+  ],
+  "modalSponsor": {
+    "id": "modal_sponsor_1",
+    "badge": "SPONSORED • เตรียมพร้อมฉุกเฉิน",
+    "title": "กระเป๋าฉุกเฉิน 72 ชม. (ไฟฉาย นกหวีด ผ้าห่มฉุกเฉิน ชุดทำแผล)",
+    "subtitle": "สินค้าใน Shopee • เช็กราคาและรายละเอียดในแอป",
+    "cta": "ดูสินค้า",
+    "url": "https://s.shopee.co.th/YOUR_LINK_GOBAG",
+    "subId": "wai_modal_story"
+  },
+  "btfBanner": {
+    "id": "btf_banner_1",
+    "badge": "ไอเทมเตรียมพร้อมประจำบ้าน",
+    "title": "รวมของฉุกเฉินติดบ้านและคอนโด: Go-Bag ไฟฉายโซลาร์ สายรัดกันตู้ล้ม",
+    "cta": "เปิดดูทั้งหมด",
+    "url": "https://s.shopee.co.th/YOUR_LINK_EMERGENCY_KIT",
+    "subId": "wai_btf_banner"
+  },
+  "affiliateCards": [
+    {
+      "id": "card_gobag",
+      "badge": "เตรียมไว้ก่อนเกิดเหตุ",
+      "emoji": "🎒",
+      "title": "กระเป๋าฉุกเฉิน Go-Bag พร้อมอุปกรณ์ยังชีพพื้นฐาน",
+      "desc": "รวมไฟฉาย นกหวีดขอความช่วยเหลือ ผ้าห่มฉุกเฉิน และชุดปฐมพยาบาลไว้หยิบได้ทันที",
+      "price": "เช็กราคา",
+      "cta": "ดูใน Shopee",
+      "url": "https://s.shopee.co.th/YOUR_LINK_GOBAG",
+      "subId": "wai_card_gobag"
+    },
+    {
+      "id": "card_flashlight",
+      "badge": "ไฟดับก็ยังสว่าง",
+      "emoji": "🔦",
+      "title": "ไฟฉายชาร์จมือหมุน/โซลาร์ + วิทยุ FM/AM",
+      "desc": "ใช้ฟังข่าวสารเมื่อสัญญาณมือถือล่มหรือไฟดับ พร้อมพอร์ตชาร์จมือถือฉุกเฉิน",
+      "price": "เช็กราคา",
+      "cta": "ดูใน Shopee",
+      "url": "https://s.shopee.co.th/YOUR_LINK_SOLAR_RADIO",
+      "subId": "wai_card_flashlight"
+    },
+    {
+      "id": "card_powerbank",
+      "badge": "สื่อสารไม่ขาดตอน",
+      "emoji": "🔋",
+      "title": "พาวเวอร์แบงก์ 20,000mAh มาตรฐาน มอก.",
+      "desc": "สำรองไฟให้โทรศัพท์ได้หลายรอบ มีระบบป้องกันการลัดวงจร",
+      "price": "เช็กราคา",
+      "cta": "ดูใน Lazada",
+      "url": "https://s.lazada.co.th/YOUR_LINK_POWERBANK",
+      "subId": "wai_card_powerbank"
+    }
+  ],
+  "guideProducts": {
+    "go-bag-checklist": [
+      {
+        "id": "g_gobag_1",
+        "emoji": "🎒",
+        "badge": "ครบชุด 72 ชม.",
+        "title": "กระเป๋าเป้ฉุกเฉิน + นกหวีด + ผ้าห่มฉุกเฉิน",
+        "desc": "ควรจัดวางไว้ใกล้มือหรือประตูทางออกบ้านและคอนโด",
+        "price": "เช็กราคา",
+        "cta": "ดูใน Shopee",
+        "url": "https://s.shopee.co.th/YOUR_LINK_GOBAG",
+        "subId": "wai_guide_gobag"
+      }
+    ],
+    "condo-earthquake-prep": [
+      {
+        "id": "g_condo_strap",
+        "emoji": "🔩",
+        "badge": "กันเฟอร์นิเจอร์ล้ม",
+        "title": "สายรัดและฉากยึดตู้สูง/ทีวีติดผนัง",
+        "desc": "ลดความเสี่ยงตู้เสื้อผ้าและชั้นวางของล้มทับขณะอาคารสูงสั่นไหว",
+        "price": "เช็กราคา",
+        "cta": "ดูใน Shopee",
+        "url": "https://s.shopee.co.th/YOUR_LINK_ANTI_TIP",
+        "subId": "wai_guide_condo"
+      }
+    ],
+    "landslide-signs": [
+      {
+        "id": "g_landslide_light",
+        "emoji": "🔦",
+        "badge": "กันน้ำ IPX6",
+        "title": "ไฟฉายคาดหัวกันน้ำสำหรับอพยพกลางคืน",
+        "desc": "ช่วยให้มือทั้งสองข้างว่างขณะเดินออกจากพื้นที่ลาดชันหรือไฟฟ้าดับ",
+        "price": "เช็กราคา",
+        "cta": "ดูใน Shopee",
+        "url": "https://s.shopee.co.th/YOUR_LINK_HEADLAMP",
+        "subId": "wai_guide_landslide"
+      }
+    ],
+    "emergency-powerbank": [
+      {
+        "id": "g_pb_20k",
+        "emoji": "🔋",
+        "badge": "ผ่าน มอก.",
+        "title": "พาวเวอร์แบงก์ 20,000mAh ชาร์จเร็ว USB-C",
+        "desc": "ควรเช็กแบตเตอรี่ให้เต็มเกิน 80% เสมอทุกต้นเดือน",
+        "price": "เช็กราคา",
+        "cta": "ดูใน Lazada",
+        "url": "https://s.lazada.co.th/YOUR_LINK_POWERBANK",
+        "subId": "wai_guide_powerbank"
+      }
+    ]
+  }
+}

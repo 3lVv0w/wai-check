@@ -1,0 +1,30 @@
+name: Preview WAI CHECK on a Firebase Hosting channel
+
+# Each pull request gets its own temporary URL, posted as a PR comment,
+# so changes can be checked on a phone before they reach the live site.
+on:
+  pull_request:
+
+permissions:
+  checks: write
+  contents: read
+  pull-requests: write
+
+jobs:
+  preview:
+    # Pull requests from forks get no secrets, so skip them instead of failing.
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      # The build runs through the predeploy hook in firebase.json, as in the live deploy.
+      - uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          expires: 7d
+          projectId: wai-check

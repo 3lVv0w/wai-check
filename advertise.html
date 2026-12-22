@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>ลงโฆษณากับ WAI CHECK — แสดงเฉพาะช่วงเวลาปกติและการเตรียมพร้อม</title>
+  <meta name="description" content="ลงโฆษณาและเป็นสปอนเซอร์ WAI CHECK: แถบโฆษณาอุปกรณ์เตรียมพร้อมฉุกเฉิน Go-Bag พาวเวอร์แบงก์ ที่ปิดตัวเองอัตโนมัติในโหมดแจ้งเตือนจริงจัง" />
+  <link rel="canonical" href="https://waicheck.com/advertise" />
+  <meta name="theme-color" content="#0b0907" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ลงโฆษณากับ WAI CHECK — แสดงเฉพาะช่วงเวลาปกติและการเตรียมพร้อม" />
+  <meta property="og:description" content="ให้แบรนด์อุปกรณ์ยังชีพ Go-Bag ไฟฉายโซลาร์ และประกันภัย ขึ้นจอในช่วงเตรียมพร้อมอย่างมีจริยธรรม" />
+  <meta property="og:url" content="https://waicheck.com/advertise" />
+  <meta property="og:image" content="https://waicheck.com/og/default.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://waicheck.com/og/default.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <script type="module" src="/src/advertise-page.js"></script>
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="page-top">
+      <a class="brand" href="/"><span class="brand-dot"></span><span class="brand-name">WAI CHECK</span></a>
+      <a class="page-back" href="/">← กลับไปเช็กแผ่นดินไหว</a>
+    </header>
+
+    <main class="doc">
+      <h1>โฆษณาที่ให้เกียรติความปลอดภัย: แสดงเฉพาะช่วงปกติ (ระดับ 1–3)</h1>
+      <p class="lead">แบรนด์อุปกรณ์เตรียมพร้อมฉุกเฉิน Go-Bag พาวเวอร์แบงก์ ไฟฉายโซลาร์ สายรัดกันตู้ล้ม และประกันภัย สามารถลงโฆษณาในโหมดเตรียมพร้อมได้ แต่เมื่อเข้าสู่ระดับ 4–5 โฆษณาบนแถบหลักจะ <strong>ปิดตัวเองอัตโนมัติ</strong> เพื่อไม่รบกวนข้อมูลความปลอดภัย</p>
+      <div class="ad-hero-ctas">
+        <a class="btn btn-vent" href="https://v0-krisada-vivek-portfolio.vercel.app/#contact" target="_blank" rel="noopener">ขอเรทและวันว่าง</a>
+        <a class="btn btn-share" href="#packages">ดูแพ็กเกจ</a>
+      </div>
+
+      <section class="panel" id="statsPanel" hidden>
+        <h2>ผู้ชมของเรา</h2>
+        <div class="ad-stats" id="adStats"></div>
+        <p class="deals-note" id="statsAsOf"></p>
+      </section>
+
+      <section class="panel">
+        <h2>ลองดู: โฆษณาปิดอัตโนมัติในโหมดแจ้งเตือนจริงจัง</h2>
+        <p>ลองเลื่อนขนาดแผ่นดินไหวตัวอย่าง เพื่อดูการทำงานของกฎ Auto-Serious เมื่อเข้าสู่ระดับ 4–5 แถบสปอนเซอร์จะปิดตัวเองทันที</p>
+        <div class="ad-demo">
+          <div class="ad-demo-reading">
+            <span class="ad-demo-temp" id="demoMag">M0.0</span>
+            <span class="level-badge" id="demoBadge">🪨 นิ่งสนิท</span>
+          </div>
+          <label class="ad-demo-slider">
+            <span>M0.0</span>
+            <input type="range" id="demoSlider" min="0" max="7" step="0.5" value="0" aria-label="ขนาดแผ่นดินไหวตัวอย่าง" />
+            <span>M7.0</span>
+          </label>
+          <div class="sponsor-bar ad-demo-bar" id="demoBar" aria-live="polite">
+            <div class="sponsor-info">
+              <div class="sponsor-tag" id="demoBarTag">SPONSORED</div>
+              <div class="sponsor-title" id="demoBarTitle">แบรนด์ของคุณ</div>
+            </div>
+            <span class="sponsor-cta">ดูโปร</span>
+          </div>
+          <p class="ad-demo-off" id="demoOff" hidden>เข้าสู่โหมดแจ้งเตือนจริงจัง (ระดับ 4–5): แถบโฆษณาปิดตัวอัตโนมัติเพื่อความสำคัญด้านความปลอดภัย</p>
+        </div>
+      </section>
+
+      <section class="panel" id="packages">
+        <h2>แพ็กเกจโฆษณา</h2>
+        <div class="ad-packages">
+          <article class="ad-package">
+            <h3>🎒 แถบเตรียมพร้อมช่วงปกติ (ระดับ 1–3)</h3>
+            <p>แถบด้านล่างหน้าแรกสำหรับการรณรงค์เตรียมความพร้อมล่วงหน้า พร้อมระบบปิดอัตโนมัติเมื่อเกิดเหตุระดับ 4–5</p>
+            <ul><li>เหมาะกับ: กระเป๋า Go-Bag พาวเวอร์แบงก์ ไฟฉาย สายรัดกันตู้ล้ม</li><li>คิดราคา: รายเดือน</li></ul>
+          </article>
+          <article class="ad-package">
+            <h3>🗺️ สปอนเซอร์หน้าจังหวัดหรือภูมิภาค</h3>
+            <p>แนะนำสินค้าหรือบริการตรวจสอบโครงสร้างอาคารบนหน้าจังหวัด (77 หน้า) เลือกเจาะภาคเหนือ ภาคตะวันตก หรือคอนโดในกรุงเทพฯ ได้</p>
+            <ul><li>เหมาะกับ: บริการตรวจสภาพบ้าน/คอนโด ประกันอัคคีภัยและแผ่นดินไหว</li><li>คิดราคา: รายเดือนต่อจังหวัดหรือต่อภาค</li></ul>
+          </article>
+          <article class="ad-package">
+            <h3>📘 สปอนเซอร์คู่มือเตรียมพร้อม</h3>
+            <p>พื้นที่แนะนำสินค้าในหน้าคู่มือเลือกซื้ออุปกรณ์ยังชีพและคู่มือคอนโดปลอดภัย โดยไม่แทรกแซงคำแนะนำด้านความปลอดภัย</p>
+            <ul><li>เหมาะกับ: แบรนด์อุปกรณ์แคมปิ้ง โซลาร์เซลล์พกพา</li><li>คิดราคา: รายเดือน</li></ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>สิ่งที่เราไม่รับลง</h2>
+        <ul>
+          <li>โฆษณาฉวยโอกาสขึ้นราคาหรือสร้างความตื่นตระหนกในภาวะวิกฤติ</li>
+          <li>การพนัน คาสิโน หวยออนไลน์ และผลิตภัณฑ์ยาสูบทุกชนิด</li>
+          <li>อุปกรณ์ตรวจจับหรือทำนายแผ่นดินไหวที่อ้างสรรพคุณเกินจริงทางวิทยาศาสตร์</li>
+          <li>โฆษณาที่ทำให้เข้าใจผิดว่าเป็นประกาศทางการของหน่วยงานรัฐ</li>
+        </ul>
+      </section>
+
+      <section class="panel">
+        <h2>ติดต่อลงโฆษณา</h2>
+        <div class="ad-hero-ctas">
+          <a class="btn btn-vent" href="https://v0-krisada-vivek-portfolio.vercel.app/#contact" target="_blank" rel="noopener">ติดต่อลงโฆษณา</a>
+        </div>
+        <p class="deals-note">ช่องทางติดต่อ: <a href="https://v0-krisada-vivek-portfolio.vercel.app/#contact" target="_blank" rel="noopener">หน้าติดต่อของผู้ดูแลเว็บ</a> (ระบุหัวข้อ "ลงโฆษณา WAI CHECK")</p>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div data-element-switcher></div>
+    <nav aria-label="ลิงก์ท้ายเว็บ">
+      <a href="/">หน้าแรก</a>
+      <a href="/provinces">ทุกจังหวัด</a>
+      <a href="/earth-safety">คู่มือรับมือแผ่นดินไหว</a>
+      <a href="/guides">คู่มือเลือกซื้อ</a>
+      <a href="/about">เกี่ยวกับเรา</a>
+      <a href="/advertise">ลงโฆษณา</a>
+      <a href="/disclosure">การเปิดเผยโฆษณา</a>
+      <a href="/privacy">นโยบายความเป็นส่วนตัว</a>
+      <a href="/terms">ข้อกำหนดการใช้งาน</a>
+      <button type="button" data-consent-open>ตั้งค่าคุกกี้</button>
+    </nav>
+    <p class="footer-disclosure">บางลิงก์ในเว็บนี้เป็นลิงก์พันธมิตร (Affiliate) ถ้าคุณซื้อสินค้าผ่านลิงก์ เราอาจได้ค่าคอมมิชชันโดยคุณไม่ต้องจ่ายเพิ่ม</p>
+    <p>© 2026 WAI CHECK • ข้อมูลแผ่นดินไหวจาก <a href="https://earthquake.usgs.gov/" target="_blank" rel="noopener">USGS</a> และดินจาก <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a></p>
+  </footer>
+</body>
+</html>

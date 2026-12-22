@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>{{pageTitle}}</title>
+  <meta name="description" content="เช็กแผ่นดินไหวใกล้เคียง ความชื้นดิน 72 ชม. และความเสี่ยงดินถล่มจังหวัด{{name}}แบบเรียลไทม์ พร้อมรายงานแรงสั่นสะเทือนเข้า Warroom กับ{{mascotName}}" />
+  <link rel="canonical" href="{{siteUrl}}/province/{{id}}" />
+  <meta name="theme-color" content="#0b0907" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="th_TH" />
+  <meta property="og:site_name" content="WAI CHECK" />
+  <meta property="og:title" content="{{name}}แผ่นดินไหวไหมวันนี้? — WAI CHECK" />
+  <meta property="og:url" content="{{siteUrl}}/province/{{id}}" />
+  <meta property="og:image" content="{{siteUrl}}/og/{{id}}.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="{{name}}แผ่นดินไหวไหมวันนี้? — WAI CHECK" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="{{siteUrl}}/og/{{id}}.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">{{jsonLd}}</script>
+  <script type="module" src="/src/province-page.js"></script>
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="page-top">
+      <a class="brand" href="/"><span class="brand-dot"></span><span class="brand-name">WAI CHECK</span></a>
+      <a class="page-back" href="/provinces">← ทุกจังหวัด</a>
+    </header>
+
+    <main class="doc" id="provinceMain" data-province-id="{{id}}" data-lat="{{lat}}" data-lon="{{lon}}">
+      <nav class="crumbs" aria-label="เส้นทาง"><a href="/">หน้าแรก</a> › <a href="/provinces">ทุกจังหวัด</a> › <span>{{name}}</span></nav>
+      <h1>{{name}}แผ่นดินไหวไหมวันนี้?</h1>
+      <p class="doc-meta">ภาค{{region}} • ข้อมูลแผ่นดินไหว USGS (800 กม.) และความชื้นดิน 72 ชม. จาก Open-Meteo</p>
+
+      <section class="panel live-card" aria-live="polite">
+        <div class="live-mascot" id="liveMascot">{{mascotSvg}}</div>
+        <div class="live-info">
+          <div class="live-label">เสถียรภาพพื้นดิน</div>
+          <div class="live-temp" id="liveMag">--</div>
+          <div class="live-sub" id="liveSub">กำลังโหลดข้อมูล USGS และสภาพดิน…</div>
+          <div class="level-badge live-badge" id="liveBadge" hidden></div>
+          <p class="live-say" id="liveSay">{{mascotName}}กำลังสังเกตแรงสั่นให้อยู่</p>
+        </div>
+      </section>
+
+      <div class="province-ctas">
+        <a class="btn btn-vent" href="/?p={{id}}">📸 ทำการ์ด Story {{name}}</a>
+        <a class="btn btn-share" href="/provinces">🗺️ ดูจังหวัดอื่น</a>
+      </div>
+      <button type="button" class="btn btn-report" data-report-open>📍 รายงานแรงสั่น / รอยร้าวใน{{name}}</button>
+
+      <section class="panel" id="nearbyReportsPanel">
+        <div class="report-feed-head">
+          <h2>รายงานจากพื้นที่จริงใน{{name}}</h2>
+          <button type="button" class="pill" data-report-open>📍 เพิ่มรายงาน</button>
+        </div>
+        <div class="report-feed" id="nearbyReportsFeed"></div>
+      </section>
+
+      <section class="panel">
+        <h2>เหตุแผ่นดินไหวใกล้{{name}} (7 วันล่าสุด)</h2>
+        <ul class="quake-list" id="quakeList"><li class="forecast-empty">กำลังโหลดข้อมูลจาก USGS…</li></ul>
+        <p class="forecast-note" id="liveAdvice"></p>
+        <p class="live-guide" id="liveGuide" hidden><a id="liveGuideLink" href="/guides"></a></p>
+      </section>
+
+      <section class="panel" id="dealsPanel" hidden>
+        <h2>อุปกรณ์เตรียมพร้อมฉุกเฉินแนะนำ</h2>
+        <div class="aff-grid" id="dealsGrid"></div>
+        <p class="deals-note">ลิงก์พันธมิตร: ถ้าซื้อผ่านลิงก์ เราอาจได้ค่าคอมมิชชันโดยคุณไม่ต้องจ่ายเพิ่ม (<a href="/disclosure">รายละเอียด</a>)</p>
+      </section>
+
+      <section class="panel">
+        <h2>ธรณีวิทยาและรอยเลื่อนใน{{name}}และภาค{{region}}</h2>
+        <p>{{regionClimate}}</p>
+      </section>
+
+      <section class="panel">
+        <h2>รู้จัก{{mascotName}} มาสคอทของ{{name}}</h2>
+        <p>{{mascotBio}}</p>
+        <p class="deals-note">{{mascotName}}เป็นตัวละครที่สร้างขึ้นเพื่อความสนุก ไม่ใช่มาสคอทอย่างเป็นทางการของจังหวัด{{name}}</p>
+      </section>
+
+      <section class="panel">
+        <h2>จังหวัดใกล้เคียง{{name}}</h2>
+        <ul class="nearby">{{nearbyLinks}}</ul>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div data-element-switcher></div>
+    <nav aria-label="ลิงก์ท้ายเว็บ">
+      <a href="/">หน้าแรก</a><a href="/provinces">ทุกจังหวัด</a><a href="/earth-safety">คู่มือรับมือแผ่นดินไหว</a><a href="/guides">คู่มือเลือกซื้อ</a><a href="/about">เกี่ยวกับเรา</a><a href="/advertise">ลงโฆษณา</a><a href="/disclosure">การเปิดเผยโฆษณา</a><a href="/privacy">นโยบายความเป็นส่วนตัว</a><a href="/terms">ข้อกำหนดการใช้งาน</a><button type="button" data-consent-open>ตั้งค่าคุกกี้</button>
+    </nav>
+    <p class="footer-disclosure">บางลิงก์ในเว็บนี้เป็นลิงก์พันธมิตร (Affiliate) ถ้าคุณซื้อสินค้าผ่านลิงก์ เราอาจได้ค่าคอมมิชชันโดยคุณไม่ต้องจ่ายเพิ่ม</p>
+    <p>© 2026 WAI CHECK • ข้อมูลแผ่นดินไหวจาก <a href="https://earthquake.usgs.gov/" target="_blank" rel="noopener">USGS</a> และดินจาก <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a></p>
+  </footer>
+</body>
+</html>
