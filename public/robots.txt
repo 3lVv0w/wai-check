@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://waicheck.com/sitemap.xml
+Sitemap: https://wai-check.web.app/sitemap.xml
